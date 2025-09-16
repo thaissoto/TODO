@@ -1,0 +1,17 @@
+{
+  "tareas": [
+    {
+      "id": "2500",
+      "texto": "bbbb",
+      "completada": "completada"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "e70e",
+      "nombre": "a",
+      "email": "a",
+      "password": "a"
+    }
+  ]
+}

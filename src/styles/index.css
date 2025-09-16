@@ -1,0 +1,159 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f9a8d4 0%, #f472b6 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+/* Contenedor principal */
+.todo-container {
+  background: #fff0f6;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  width: 450px;
+  max-width: 100%;
+}
+
+/* Input + Botón agregar */
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.todo-input input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #fbcfe8;
+  border-radius: 12px;
+  outline: none;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.todo-input input:focus {
+  border-color: #ec4899;
+}
+
+.btn-add {
+  background: #ec4899;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.btn-add:hover {
+  background: #db2777;
+}
+
+/* Lista de tareas */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Cada tarea */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffe4e6;
+  padding: 12px 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.todo-item:hover {
+  transform: translateY(-2px);
+}
+
+.todo-item span {
+  font-size: 16px;
+  color: #4a044e;
+}
+
+.todo-item.completed span {
+  text-decoration: line-through;
+  color: #9d174d;
+}
+
+/* Botones de acciones */
+.todo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-delete,
+.btn-edit {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+.btn-delete {
+  background: #fb7185;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #f43f5e;
+}
+
+.btn-edit {
+  background: #f9a8d4;
+  color: #4a044e;
+}
+
+.btn-edit:hover {
+  background: #f472b6;
+  color: white;
+}
+
+/* Input de edición */
+.todo-edit {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.todo-edit input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #fbcfe8;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.todo-edit button {
+  background: #ec4899;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.todo-edit button:hover {
+  background: #db2777;
+}
